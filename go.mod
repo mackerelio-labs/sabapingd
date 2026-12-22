@@ -2,6 +2,8 @@ module github.com/mackerelio-labs/sabapingd
 
 go 1.26.10
 
+toolchain go1.27.4
+
 require (
 	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/docker/go-units v0.5.0
