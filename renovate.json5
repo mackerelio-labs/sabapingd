@@ -9,8 +9,8 @@
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true,
-      "automergeType": "pr"
-      "addLabels": ["renovate/auto-approve"]
+      "automergeType": "pr",
+      "addLabels": ["renovate/auto-approve"],
     },
     {
       // Go toolchain patchバージョン更新はautomergeする
@@ -19,8 +19,8 @@
       "matchDepTypes": ["toolchain"],
       "matchUpdateTypes": ["patch"],
       "automerge": true,
-      "automergeType": "pr"
-      "addLabels": ["renovate/auto-approve"]
+      "automergeType": "pr",
+      "addLabels": ["renovate/auto-approve"],
     },
     {
       // Go toolchain minorバージョン更新はautomergeしない
